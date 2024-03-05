@@ -1,0 +1,1 @@
+Superseded by https://yuzu-emu.org/bounties/

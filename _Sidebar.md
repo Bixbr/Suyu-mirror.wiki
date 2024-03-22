@@ -1,14 +1,12 @@
-[Home](https://github.com/yuzu-emu/yuzu/wiki)
+[Home](https://git.suyu.dev/suyu/suyu/wiki)
 ---
   * **Users:**
-    * [Quickstart guide](https://yuzu-emu.org/help/quickstart/)
+    * [Quickstart guide](https://suyu.dev/help/quickstart/)
     * [FAQ](wiki/FAQ)
     * [Overview of Switch Game Formats](wiki/Overview-of-Switch-Game-Formats)
     * [User Directory](wiki/User-Directory)
-    * [yuzu Early Access](https://yuzu-emu.org/help/early-access/)
-    * [yuzu Web Service](wiki/yuzu-Web-Service)
-    * [Telemetry](https://yuzu-emu.org/help/feature/telemetry/)
-    * [Boxcat](https://yuzu-emu.org/help/feature/boxcat/)
+    * [Telemetry](https://suyu.dev/help/feature/telemetry/)
+    * [Boxcat](https://suyu.dev/help/feature/boxcat/)
     * [Recommended GPU Drivers for Linux](wiki/Recommended-GPU-Drivers-for-Linux)
 
 #
@@ -18,7 +16,7 @@
 ---
 
   * **[Developers](wiki/Developer-Information):**
-    * Building yuzu:
+    * Building suyu:
         * [Windows](wiki/Building-for-Windows)
         * [Linux](wiki/Building-for-Linux)
         * [Android](wiki/Building-for-Android)

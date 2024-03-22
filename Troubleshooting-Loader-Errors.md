@@ -1,7 +1,7 @@
 # WIP, please ignore
 
 
-#### To use this list, press Ctrl-F (or Cmd-F on Mac) and then type in the error code from yuzu. This should look similar to `XXXX-XXXX` where the Xs represent numbers and letters.
+#### To use this list, press Ctrl-F (or Cmd-F on Mac) and then type in the error code from suyu. This should look similar to `XXXX-XXXX` where the Xs represent numbers and letters.
 
 | Error Code | Description |
 | -- | --|

@@ -1,21 +1,21 @@
-This is a guide to a typical Git workflow with yuzu. It covers forking from the main repository, creating a branch, keeping your branch up to date with the main repository, resolving conflicts, and merging back into the main repository. It's not meant to be a hard-and-fast set of rules. However, if you follow something along these lines, you'll be less likely to piss people off.
+ This is a guide to a typical Git workflow with suyu. It covers forking from the main repository, creating a branch, keeping your branch up to date with the main repository, resolving conflicts, and merging back into the main repository. It's not meant to be a hard-and-fast set of rules. However, if you follow something along these lines, you'll be less likely to piss people off.
 
-It's appreciated if every single commit in a branch on its own compiles on all supported platforms (Windows, Linux, and OS X) and doesn't cause any regressions if the commits after it were left unmerged. We understand that with early development, sometimes it's easier to commit early-and-often, and sometimes you may unintentionally break things (and then later fix them in your branch). If this is part of your workflow, we expect appropriate use of Git rebase to squash broken commits and resolve merge conflicts. If you don't know how Git rebase works, please read [this article](http://git-scm.com/book/en/Git-Branching-Rebasing) before developing for yuzu.
+It's appreciated if every single commit in a branch on its own compiles on all supported platforms (Windows, Linux, and OS X) and doesn't cause any regressions if the commits after it were left unmerged. We understand that with early development, sometimes it's easier to commit early-and-often, and sometimes you may unintentionally break things (and then later fix them in your branch). If this is part of your workflow, we expect appropriate use of Git rebase to squash broken commits and resolve merge conflicts. If you don't know how Git rebase works, please read [this article](http://git-scm.com/book/en/Git-Branching-Rebasing) before developing for suyu.
 
 ## Terminology
 
-* `upstream`: Main project repository (https://github.com/yuzu-emu/yuzu)
-* `origin`: Your GitHub forked project repository (e.g. https://github.com/bunnei/yuzu)
+* `upstream`: Main project repository (https://git.suyu.dev/suyu/suyu)
+* `origin`: Your GitHub forked project repository (e.g. https://github.com/bunnei/suyu)
 
 ## Before you begin
 
 1. GitHub fork the project
 2. Clone your GitHub fork locally
-    * `git clone https://github.com/your-username/yuzu.git`
+    * `git clone https://github.com/your-username/suyu.git`
 3. Grab the submodules
     * `git submodule update --init --recursive`
 4. Set your `upstream` to the main project repository
-    * `git remote add upstream https://github.com/yuzu-emu/yuzu.git`
+    * `git remote add upstream https://git.suyu.dev/suyu/suyu.git`
 5. Set your Git identity configuration
     * `git config --global user.name "your-username"`
     * `git config --global user.email your-email@example.com`
@@ -75,10 +75,10 @@ To append changes to the most recently made commit, simply perform the following
         * Now, you should see a file containing all the commits on this branch.
         * For all commits that address feedback, replace `pick` with `fixup`. Re order if required (beware, you might get conflicts at this stage! Resolve them carefully, then use `git rebase --continue`)
         * You can also change commit messages by replacing `pick` with `reword`.
-        * Then follow the steps as directed by Git (These are not specific to yuzu, so you shouldn't have a problem if you use Git regularly.)
+        * Then follow the steps as directed by Git (These are not specific to suyu, so you shouldn't have a problem if you use Git regularly.)
         * Rebase complete!
 2. Update `origin/new-branch-name`
     * `git push origin new-branch-name --force`
 3. Merge your branch in
     * Always merge using the >merge< button in the GitHub pull request
-    * If GitHub says the branch cannot be merged automatically, you've likely done something incorrectly (e.g. you did not fully rebase changes from `upstream/master` into your branch). If things don't work for you, don't hesitate to ask us for help @ #yuzu-emu on [libera](https://web.libera.chat) or @ #yuzu-general on [Discord](https://discordapp.com/invite/u77vRWY). Mastering Git is not as easy as it might sound, but we'll happily help you get started.
+    * If GitHub says the branch cannot be merged automatically, you've likely done something incorrectly (e.g. you did not fully rebase changes from `upstream/master` into your branch). If things don't work for you, don't hesitate to ask us for help @ #suyu-emu on [libera](https://web.libera.chat) or @ #suyu-general on [Discord](https://discord.gg/suyu). Mastering Git is not as easy as it might sound, but we'll happily help you get started.

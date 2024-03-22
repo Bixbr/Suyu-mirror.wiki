@@ -14,7 +14,6 @@
 #
   * **General:**
     * [Contributing](wiki/Contributing)
-    * [Bounties](https://yuzu-emu.org/bounties/)
 
 ---
 

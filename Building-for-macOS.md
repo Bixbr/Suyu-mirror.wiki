@@ -4,12 +4,6 @@ This article was written for developers. suyu support for macOS is not ready for
 ---
 If you are compiling on Intel Mac or are using a Rosetta Homebrew installation, you must replace all references of `/opt/homebrew` to `/usr/local`.
 
-Clone suyu with git:
-```sh
-git clone --recursive https://git.suyu.dev/suyu/suyu.git
-cd suyu
-```
-
 Install dependencies from Homebrew:
 ```sh
 brew install autoconf automake boost ccache ffmpeg fmt glslang hidapi libtool libusb lz4 ninja nlohmann-json openssl pkg-config qt@5 sdl2 speexdsp zlib zlib zstd cmake Catch2 molten-vk vulkan-loader
@@ -17,7 +11,7 @@ brew install autoconf automake boost ccache ffmpeg fmt glslang hidapi libtool li
 
 Clone the repo
 ```sh
-git clone https://gitlab.com/suyu-emu/suyu.git
+git clone --recursive https://git.suyu.dev/suyu/suyu.git
 
 cd suyu
 

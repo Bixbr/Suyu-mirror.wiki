@@ -74,11 +74,7 @@ This is only for listing iGPU support.</p>
 </li>
 <li>
 <p>Mobile CPUs will not reach the same performance as their desktop counterparts due to thermal, power, and technical limitations.</p>
-</li>
-<li>
-<p>Check our recommended settings and drivers <a href="https://community.citra-emu.org/t/recommended-settings/319349">here</a>.</p>
-</li>
-<li>
+
 <p><strong>GPUs must support OpenGL 4.6 &amp; OpenGL Compatibility profile, or Vulkan 1.1 (or higher).</strong><br>
 To find out if your GPU meets these requirements, visit <a href="https://opengl.gpuinfo.org">https://opengl.gpuinfo.org</a> or <a href="https://vulkan.gpuinfo.org/">https://vulkan.gpuinfo.org/</a> and check your GPU details.<br></p>
 </li>

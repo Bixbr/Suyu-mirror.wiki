@@ -9,17 +9,17 @@
 <p><strong>Recommended:</strong> Intel Core i5-11400 / AMD Ryzen 5 3600 / Qualcomm Snapdragon 865</p>
 </li>
 <li>
-<p><strong>Optimal:</strong> Intel Core i9-13900K / AMD Ryzen 7 7800X3D / Qualcomm Snapdragon 8 Gen 2</p>
+<p><strong>Optimal:</strong> Intel Core i9-14900K / AMD Ryzen 9 7950X / Qualcomm Snapdragon 8 Gen 3</p>
 </li>
 </ul>
 <h4 id="dedicated-graphics">Dedicated graphics:</h4>
 <p>OpenGL 4.6 or Vulkan 1.1 compatible hardware and drivers are mandatory. Half-float support and VP9 decoding support are recommended.</p>
 <ul>
 <li>
-<p><strong>Minimum for Linux:</strong> NVIDIA GeForce GT 1050 4GB / AMD Radeon R7 240 4GB</p>
+<p><strong>Minimum for Linux:</strong> NVIDIA GeForce GTX 1050 Ti 4GB / AMD Radeon R7 240 4GB</p>
 </li>
 <li>
-<p><strong>Minimum for Windows:</strong> NVIDIA GeForce GT 1050 4GB / AMD Radeon RX 550 4GB</p>
+<p><strong>Minimum for Windows:</strong> NVIDIA GeForce GTX 1050 Ti 4GB / AMD Radeon RX 550 4GB</p>
 </li>
 <li>
 <p><strong>Recommended:</strong> NVIDIA GeForce GTX 1660 6GB / AMD Radeon RX 5500 8GB <a href="https://git.suyu.dev/suyu/suyu/raw/branch/dev/img/maximum-clocks.png">(with &ldquo;Force maximum clocks&rdquo; enabled)</a></p>

@@ -22,10 +22,10 @@
 <p><strong>Minimum for Windows:</strong> NVIDIA GeForce GT 1050 4GB / AMD Radeon RX 550 4GB</p>
 </li>
 <li>
-<p><strong>Recommended:</strong> NVIDIA GeForce GTX 1660 6GB / AMD Radeon RX 5500 8GB <a href="https://yuzu-mirror.github.io/entry/yuzu-progress-report-jan-2023/turboui.png">(with &ldquo;Force maximum clocks&rdquo; enabled)</a></p>
+<p><strong>Recommended:</strong> NVIDIA GeForce GTX 1660 6GB / AMD Radeon RX 5500 8GB <a href="https://git.suyu.dev/suyu/suyu/raw/branch/dev/img/maximum-clocks.png">(with &ldquo;Force maximum clocks&rdquo; enabled)</a></p>
 </li>
 <li>
-<p><strong>Optimal:</strong> NVIDIA Geforce RTX 3060 12GB / AMD Radeon RX 6700 10GB <a href="https://yuzu-mirror.github.io/entry/yuzu-progress-report-jan-2023/turboui.png">(with &ldquo;Force maximum clocks&rdquo; enabled)</a></p>
+<p><strong>Optimal:</strong> NVIDIA Geforce RTX 3060 12GB / AMD Radeon RX 6700 10GB <a href="https://git.suyu.dev/suyu/suyu/raw/branch/dev/img/maximum-clocks.png">(with &ldquo;Force maximum clocks&rdquo; enabled)</a></p>
 </li>
 </ul>
 <h4 id="integrated-graphics">Integrated graphics:</h4>

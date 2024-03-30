@@ -87,6 +87,7 @@ cmake .. -GNinja -DSUYU_USE_BUNDLED_VCPKG=ON -DSUYU_TESTS=OFF
 ninja
 sudo ninja install 
 ```
+You may also want to include support for Discord Rich Presence by adding `-USE_DISCORD_PRESENCE=ON` after `cmake ..`
 
 Optionally, you can use `cmake-gui ..` to adjust various options (e.g. disable the Qt GUI).
 

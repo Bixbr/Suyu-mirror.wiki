@@ -5,7 +5,7 @@ It's appreciated if every single commit in a branch on its own compiles on all s
 ## Terminology
 
 * `upstream`: Main project repository (https://git.suyu.dev/suyu/suyu)
-* `origin`: Your GitHub forked project repository (e.g. https://github.com/bunnei/suyu)
+* `origin`: Your forked project repository (e.g. https://git.suyu.dev/your-username/suyu)
 
 ## Before you begin
 

@@ -4,7 +4,7 @@ suyu is an experimental open-source emulator for the Nintendo Switch. It is writ
 
 Check out our [website](https://suyu.dev/)!
 
-For development discussion, please join us on [Discord](https://discord.gg/suyu).
+For development discussion, please join us on [Suyu chat](https://chat.suyu.dev/).
 
 ## Development
 

@@ -4,11 +4,11 @@ suyu is an experimental open-source emulator for the Nintendo Switch. It is writ
 
 Check out our [website](https://suyu.dev/)!
 
-For development discussion, please join us on [Suyu chat](https://chat.suyu.dev/).
+For development discussion, please join us on [suyu chat](https://chat.suyu.dev/) or [r/suyu](https://www.reddit.com/r/suyu).
 
 ## Development
 
-Most of the development happens on GitHub. It's also where [our central repository](https://git.suyu.dev/suyu/suyu) is hosted.
+Most of the development happens on Git. It's also where [our central repository](https://git.suyu.dev/suyu/suyu) is hosted.
 
 If you want to contribute, please take a look at the [Contributor's Guide](https://git.suyu.dev/suyu/suyu/wiki/Contributing) and [Developer Information](https://git.suyu.dev/suyu/suyu/wiki/Developer-Information). You should as well contact any of the developers on Discord in order to know about the current state of the emulator.
 
